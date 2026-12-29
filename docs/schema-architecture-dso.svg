@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 760" width="1120" height="760" role="img" aria-labelledby="title desc">
+  <title id="title">Architecture IA DSO Digital : agents, skills et garde-fous</title>
+  <desc id="desc">Schéma en cinq étages montrant le flux complet depuis la demande dans Claude Code jusqu'à la décision humaine et au registre d'erreurs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBFDFF"/>
+      <stop offset="100%" stop-color="#F1F7FA"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#166474"/>
+      <stop offset="100%" stop-color="#26A2BA"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0D3440" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 z" fill="#166474"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 z" fill="#6F8C99"/>
+    </marker>
+    <style>
+      .t-title { font-family: Outfit, Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #05070A; }
+      .t-sub { font-family: Outfit, Arial, sans-serif; font-size: 13px; font-weight: 500; fill: #496370; }
+      .t-stage { font-family: JetBrains Mono, monospace; font-size: 11px; font-weight: 700; fill: #166474; letter-spacing: 0.08em; }
+      .t-card { font-family: Outfit, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #05070A; }
+      .t-body { font-family: Outfit, Arial, sans-serif; font-size: 12px; font-weight: 400; fill: #203744; }
+      .t-mono { font-family: JetBrains Mono, monospace; font-size: 11px; font-weight: 500; fill: #166474; }
+      .t-pill { font-family: JetBrains Mono, monospace; font-size: 10.5px; font-weight: 700; fill: #FFFFFF; }
+      .t-loop { font-family: Outfit, Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #166474; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="760" rx="18" fill="url(#bg)" stroke="#DCE8EE" stroke-width="1.5"/>
+
+  <!-- En-tête -->
+  <rect x="36" y="28" width="10" height="44" rx="4" fill="url(#accent)"/>
+  <text x="60" y="49" class="t-title">Architecture IA DSO Digital : agents, skills et garde-fous</text>
+  <text x="60" y="69" class="t-sub">Règle centrale : un seul routeur, les scripts avant l'IA, un relecteur indépendant et l'humain qui valide avant toute sortie.</text>
+
+  <!-- ETAGE 1 : ENTREE -->
+  <text x="40" y="114" class="t-stage">01 · ENTRÉE</text>
+  <g filter="url(#shadow)">
+    <rect x="40" y="124" width="990" height="66" rx="12" fill="#FFFFFF" stroke="#CFE0E8" stroke-width="1.5"/>
+    <rect x="56" y="138" width="150" height="38" rx="8" fill="url(#accent)"/>
+    <text x="131" y="161" text-anchor="middle" class="t-pill">DEMANDE HUMAINE</text>
+    <text x="226" y="153" class="t-card">Demande en français dans Claude Code</text>
+    <text x="226" y="172" class="t-body">Ex. : « prépare un article SEO », « enrichis cette liste », « audite ce site avant mise en ligne ».</text>
+    <rect x="815" y="138" width="195" height="38" rx="8" fill="#EEF6F9" stroke="#C5DCE5"/>
+    <text x="912" y="154" text-anchor="middle" class="t-mono">Modèles adaptés au coût</text>
+    <text x="912" y="169" text-anchor="middle" class="t-body">Tri rapide vs arbitrage fort</text>
+  </g>
+
+  <line x1="535" y1="190" x2="535" y2="218" stroke="#166474" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ETAGE 2 : ROUTAGE -->
+  <text x="40" y="216" class="t-stage">02 · ROUTAGE &amp; GARDE-FOUS</text>
+  <g filter="url(#shadow)">
+    <rect x="40" y="226" width="315" height="90" rx="12" fill="#FFFFFF" stroke="#CFE0E8" stroke-width="1.5"/>
+    <text x="58" y="252" class="t-card">Hooks automatiques</text>
+    <text x="58" y="272" class="t-body">Se déclenchent avant l'exécution</text>
+    <text x="58" y="294" class="t-mono">garde-prompt-injection · context</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="377" y="226" width="315" height="90" rx="12" fill="#FFFFFF" stroke="#166474" stroke-width="2"/>
+    <text x="395" y="252" class="t-card">Routeur unique</text>
+    <text x="395" y="272" class="t-body">Décompose, sans jamais coder lui-même</text>
+    <text x="395" y="294" class="t-mono">growth-orchestrateur</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="714" y="226" width="316" height="90" rx="12" fill="#FFFFFF" stroke="#CFE0E8" stroke-width="1.5"/>
+    <text x="732" y="252" class="t-card">Carte anti-collision</text>
+    <text x="732" y="272" class="t-body">Vérifie quel skill répond à quelle phrase</text>
+    <text x="732" y="294" class="t-mono">TRIGGERS.csv · trigger-conflict.py</text>
+  </g>
+  <line x1="355" y1="271" x2="375" y2="271" stroke="#166474" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="714" y1="271" x2="694" y2="271" stroke="#166474" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <line x1="535" y1="316" x2="535" y2="344" stroke="#166474" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ETAGE 3 : EXECUTION (SKILLS) -->
+  <text x="40" y="342" class="t-stage">03 · EXÉCUTION (196 SKILLS CLASSÉS PAR MÉTIER · UN SEUL NIVEAU DE DÉLÉGATION)</text>
+  <g filter="url(#shadow)">
+    <rect x="40" y="352" width="234" height="106" rx="12" fill="#FFFFFF" stroke="#CFE0E8" stroke-width="1.5"/>
+    <text x="58" y="378" class="t-card">Prospection &amp; données</text>
+    <text x="58" y="399" class="t-body">Ciblage, enrichissement email</text>
+    <text x="58" y="416" class="t-body">et OSINT sur sources croisées</text>
+    <text x="58" y="440" class="t-mono">prospecteur · veilleur</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="292" y="352" width="234" height="106" rx="12" fill="#FFFFFF" stroke="#CFE0E8" stroke-width="1.5"/>
+    <text x="310" y="378" class="t-card">Contenu, SEO &amp; GEO</text>
+    <text x="310" y="399" class="t-body">Brief, rédaction E-E-A-T,</text>
+    <text x="310" y="416" class="t-body">optimisation moteurs IA et on-page</text>
+    <text x="310" y="440" class="t-mono">contenu-* · seo-orchestrator</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="544" y="352" width="234" height="106" rx="12" fill="#FFFFFF" stroke="#CFE0E8" stroke-width="1.5"/>
+    <text x="562" y="378" class="t-card">Vente, client &amp; pilotage</text>
+    <text x="562" y="399" class="t-body">Devis, propositions, suivi client,</text>
+    <text x="562" y="416" class="t-body">revue de pipeline et reporting</text>
+    <text x="562" y="440" class="t-mono">vente-* · client-* · pilotage-*</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="796" y="352" width="234" height="106" rx="12" fill="#FFFFFF" stroke="#CFE0E8" stroke-width="1.5"/>
+    <text x="814" y="378" class="t-card">Sites, scripts &amp; visuels</text>
+    <text x="814" y="399" class="t-body">Construction, audit sécurité,</text>
+    <text x="814" y="416" class="t-body">connecteurs MCP et rendus</text>
+    <text x="814" y="440" class="t-mono">site-* · web-qa-* · visuel-*</text>
+  </g>
+
+  <line x1="535" y1="458" x2="535" y2="486" stroke="#166474" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ETAGE 4 : CONTROLE INDEPENDANT -->
+  <text x="40" y="484" class="t-stage">04 · CONTRÔLE INDÉPENDANT (ZÉRO AUTO-ÉVALUATION)</text>
+  <g filter="url(#shadow)">
+    <rect x="40" y="494" width="480" height="102" rx="12" fill="#FFFFFF" stroke="#166474" stroke-width="1.5"/>
+    <rect x="58" y="510" width="150" height="24" rx="6" fill="#EEF6F9" stroke="#C5DCE5"/>
+    <text x="133" y="526" text-anchor="middle" class="t-mono">1. SCRIPTS (0 IA)</text>
+    <text x="58" y="553" class="t-card">Contrôles déterministes bloquants</text>
+    <text x="58" y="573" class="t-body">Attrapent tout ce qui est objectif : secrets, collisions, liens, tirets,</text>
+    <text x="58" y="588" class="t-mono">secret-scan · prevol · trigger-conflict.py</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="550" y="494" width="480" height="102" rx="12" fill="#FFFFFF" stroke="#166474" stroke-width="1.5"/>
+    <rect x="568" y="510" width="198" height="24" rx="6" fill="#EEF6F9" stroke="#C5DCE5"/>
+    <text x="667" y="526" text-anchor="middle" class="t-mono">2. AGENTS (LECTURE SEULE)</text>
+    <text x="568" y="553" class="t-card">Sous-agents séparés en contexte neuf</text>
+    <text x="568" y="573" class="t-body">Vérifient faits, clarté à froid et note finale sans pouvoir modifier le fichier.</text>
+    <text x="568" y="588" class="t-mono">reviewer · lecteur-froid · juge (&gt;= 8/10)</text>
+  </g>
+  <line x1="520" y1="545" x2="548" y2="545" stroke="#166474" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="535" y1="596" x2="535" y2="624" stroke="#166474" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ETAGE 5 : DECISION & APPRENTISSAGE -->
+  <text x="40" y="622" class="t-stage">05 · DÉCISION HUMAINE &amp; APPRENTISSAGE</text>
+  <g filter="url(#shadow)">
+    <rect x="40" y="632" width="480" height="92" rx="12" fill="#166474"/>
+    <text x="64" y="661" font-family="Outfit, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Validation humaine obligatoire</text>
+    <text x="64" y="683" font-family="Outfit, Arial, sans-serif" font-size="12.5" fill="#E3F2F6">Aucun envoi d'email, aucun post, aucune mise en ligne</text>
+    <text x="64" y="701" font-family="Outfit, Arial, sans-serif" font-size="12.5" fill="#E3F2F6">ne part sans le feu vert final de Teddy.</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="550" y="632" width="480" height="92" rx="12" fill="#FFFFFF" stroke="#166474" stroke-width="1.5"/>
+    <text x="572" y="660" class="t-card">Boucle d'erreurs (meta-autocorrection)</text>
+    <text x="572" y="681" class="t-body">Chaque défaut confirmé est consigné au registre.</text>
+    <text x="572" y="701" class="t-mono">3 récidives d'une même classe = nouveau script bloquant</text>
+  </g>
+  <line x1="520" y1="678" x2="548" y2="678" stroke="#166474" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Boucle de retour verticale à droite -->
+  <path d="M1030 678 L1076 678 L1076 271 L1034 271" fill="none" stroke="#6F8C99" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow-muted)"/>
+  <text x="1086" y="485" transform="rotate(-90 1086 485)" text-anchor="middle" class="t-loop">durcit les règles et les scripts</text>
+</svg>

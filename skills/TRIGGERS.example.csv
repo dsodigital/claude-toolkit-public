@@ -1,0 +1,16 @@
+skill,famille,couche,type,phrase
+growth-orchestrateur,orchestration,couche,declencheur,de bout en bout
+growth-orchestrateur,orchestration,couche,declencheur,par quel skill je passe
+growth-orchestrateur,orchestration,couche,declencheur,workflow complet
+meta-autocorrection,qualite,couche,declencheur,evite que ca se reproduise
+meta-autocorrection,qualite,couche,declencheur,post mortem
+meta-autocorrection,qualite,couche,declencheur,un juge a trouve un defaut
+secret-scan,securite,couche,declencheur,avant de pousser
+secret-scan,securite,couche,declencheur,controle de confidentialite
+secret-scan,securite,couche,declencheur,scan avant push
+contenu-brief-article,contenu,,declencheur,brief article
+contenu-brief-article,contenu,,declencheur,structure un article seo
+contenu-redaction-article,contenu,,declencheur,redige l article
+contenu-geo-optimizer,contenu,,declencheur,optimisation geo
+prospection-cartographie-marche,prospection,,declencheur,cartographie de marche
+prospection-appel-froid,prospection,,declencheur,script appel froid

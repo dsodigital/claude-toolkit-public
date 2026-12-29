@@ -1,0 +1,17 @@
+# Secrets et configs locales (ne jamais versionner)
+.env
+.env.*
+*.local.json
+settings.local.json
+markers.local.json
+.claude.json
+.credentials.json
+
+# Données et exports
+*.csv
+!skills/TRIGGERS.example.csv
+*.sqlite
+*.db
+__pycache__/
+*.pyc
+.DS_Store

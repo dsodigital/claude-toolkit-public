@@ -1,0 +1,13 @@
+{
+  "env": {
+    "EXAMPLE_API_KEY": "REMPLACER_PAR_VOTRE_CLE_LOCALE"
+  },
+  "permissions": {
+    "allow": [],
+    "deny": [
+      "Read(.env)",
+      "Read(**/*secret*)",
+      "Read(**/*.local.json)"
+    ]
+  }
+}
